@@ -23,3 +23,6 @@ On utilise un package [pyfirmata](https://pypi.org/project/pyFirmata/) ([documen
 * `>>> board.analog[0].read()`
 * `0.661440304938`
 
+# Tutos sur les capteurs pour Arduino
+
+- https://randomnerdtutorials.com/arduino-bh1750-ambient-light-sensor/
